@@ -1,11 +1,11 @@
 # SPRINT (2026-12-05)
 
 ## Doing
-- Package and rename (user, 2026-12-05): pure-Python pip package `channellast` with the `channellast` command (convert / build /
-  bench / bench-ops), repo renamed ChannelLastOps -> channellast, PyPI upload by the user (twine, their token). ModelTemplate links
-  and install line follow the rename.
-- `cross/` (was `jetson/`): C++ plugin library of the same plugins, cross-compile for Jetson, parked (x86 checked, aarch64 untested;
-  not in the pip package).
+- Nothing open. `cross/` (C++ plugin library for Jetson) is parked: x86 checked, aarch64 untested, not in the pip package.
+
+## Done 2026-12-06
+- Package and rename: pure-Python pip package `channellast` (convert / build / bench / bench-ops), on PyPI (0.1.0), repo renamed
+  ChannelLastOps -> channellast, ModelTemplate links, install line and HF card follow the rename.
 
 ## Done 2026-12-05
 - INT8 1x1 Conv form under `--no-flat` (0.86x -> 1.11x), flat blocked by a TensorRT build bug; 122 tests.
